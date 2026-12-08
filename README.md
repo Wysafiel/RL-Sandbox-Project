@@ -12,9 +12,13 @@ The code is made of plain modern C++ paired with the SFML graphic framework.
 - Interactive interface for customizing the environment
 - Tabular Q-learning implementation
 
+# Download
+
+Click on the link to download a compiled version:
+https://github.com/Wysafiel/RL-Sandbox-Project/releases/tag/Download
+
 # Building
 
 Requires:
 - C++17 or more Compiler
 - SFML 3.0
-
