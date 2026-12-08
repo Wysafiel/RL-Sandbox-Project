@@ -24,3 +24,10 @@ If you have a different operating system, follow the Build instructions instead.
 Requires:
 - C++17 or more Compiler
 - SFML 3.0
+
+Steps:
+```bash<br/>
+git clone https://github.com/Wysafiel/RL-Sandbox-Project.git<br/>
+cd RL-Sandbox-Project<br/>
+cmake -B build<br/>
+cmake --build build<br/>
