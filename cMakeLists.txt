@@ -17,3 +17,15 @@ FetchContent_MakeAvailable(SFML)
 
 add_executable(RL-Sandbox main.cpp)
 target_link_libraries(RL-Sandbox PRIVATE SFML::Graphics)
+
+add_custom_command(TARGET RL-Sandbox POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+    "${CMAKE_SOURCE_DIR}/fonts"
+    "$<TARGET_FILE_DIR:RL-Sandbox>/fonts"
+)
+
+add_custom_command(TARGET RL-Sandbox POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+    "${CMAKE_SOURCE_DIR}/maps"
+    "$<TARGET_FILE_DIR:RL-Sandbox>/maps"
+)
