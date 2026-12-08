@@ -4,7 +4,7 @@ A framework for tabular Q-learning with an executable application,
 built as my first passion project in reinforcement learning. <br/>
 It features a simple visual representation of the learning process, 
 along with an interface for customizing the environment. <br/>
-The code is written in modern C++ with the SFML graphics library. <br/>
+The code is written in modern C++ with the SFML graphics library. <br/> <br/>
 
 <img width="959" height="563" alt="Preview" src="https://github.com/user-attachments/assets/815d4d81-5b87-4825-8dc3-3fdcd29b104c" />
 
@@ -30,7 +30,7 @@ https://github.com/Wysafiel/RL-Sandbox-Project/releases/tag/Download
 - SFML 3.0
 - Git
 
-**Steps:**
+**Steps:** <br/>
 Open the terminal and run:
 
 ```bash
@@ -48,7 +48,7 @@ The reward is computed through the Bellman Equation. <br/>
 The training is asynchronous, to ensure the responsivness of the program even on large maps. </br>
 The map is internally represented by a 2D array. <br/>
 The algorithm, map-system, file-system and graphic are all handled independently. <br/>
-All the code is templated and runs at compile-time.
+All the classes are templated and most of the code is computed at compile-time.
 
 # Extra
 
