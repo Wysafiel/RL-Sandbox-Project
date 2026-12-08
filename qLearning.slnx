@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="qLearning.vcxproj" Id="fdd9bdb3-30ca-46be-975c-b7a9ac7a5c74" />
-</Solution>
