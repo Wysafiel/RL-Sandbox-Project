@@ -1,8 +1,8 @@
 # RL-Sandbox-Project
 
-This Framework of Q-tabular learning and executable application is the result of my first passion project in the world of Reinforcment Learning.
-It features a simple visual represantation of the learning process of the algorythm, along with an interface for the customization of the environment.
-The code is made of plain modern C++ paired with the SFML graphic framework.
+This Framework of Q-tabular learning and executable application is the result of my first passion project in the world of Reinforcment Learning.<br/>
+It features a simple visual represantation of the learning process of the algorythm, along with an interface for the customization of the environment.<br/>
+The code is made of plain modern C++ paired with the SFML graphic framework.<br/>
 
 <img width="959" height="563" alt="Preview" src="https://github.com/user-attachments/assets/815d4d81-5b87-4825-8dc3-3fdcd29b104c" />
 
@@ -14,7 +14,7 @@ The code is made of plain modern C++ paired with the SFML graphic framework.
 
 # Download
 
-Click on the link to download a compiled version:
+Click on the link to download a compiled version:<br/>
 https://github.com/Wysafiel/RL-Sandbox-Project/releases/tag/Download
 
 # Building
