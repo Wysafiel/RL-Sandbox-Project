@@ -42,13 +42,13 @@ cmake --build build
 
 # Specifics
 
-The Algorithm is an implementation of the Q-Table Learning. </br>
-It features a map-adaptive decayng epsilon to balance exploration and exploiting during the early and advanced stages. <br/>
-The reward is computed through the Bellman Equation. <br/>
-The training is asynchronous, to ensure the responsivness of the program even on large maps. </br>
+The Algorithm is an implementation of the Q-Table Learning.
+- It features a map-adaptive decayng epsilon to balance exploration and exploiting during the early and advanced stages.
+- The reward is computed through the Bellman Equation.
+- The training is asynchronous, to ensure the responsivness of the program even on large maps. 
 The map is internally represented by a 2D array. <br/>
 The algorithm, map-system, file-system and graphic are all handled independently. <br/>
-All the classes are templated and most of the code is computed at compile-time.
+**All the classes are templated and most of the code is computed at compile-time.**
 
 # Extra
 
