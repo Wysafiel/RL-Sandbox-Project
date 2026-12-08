@@ -15,5 +15,5 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(SFML)
 
-add_executable(main.cpp)
+add_executable(RL-Sandbox main.cpp)
 target_link_libraries(RL-Sandbox PRIVATE SFML::Graphics)
