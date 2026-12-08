@@ -18,7 +18,7 @@ The code is made of plain modern C++ paired with the SFML graphic framework.<br/
 The link works with Windows 64-bit only.<br/>
 If you have a different operating system, follow the Build instructions instead.<br/>
 
-Click on the link to download a compiled version:
+Click on the link to download a compiled version:<br/>
 https://github.com/Wysafiel/RL-Sandbox-Project/releases/tag/Download <br/>
 
 # Build
