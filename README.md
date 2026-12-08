@@ -53,13 +53,11 @@ All the code is templated and runs at compile-time.
 # Extra
 
 This project was made by an undergraduate with a passion for C++ and machine learning. <br/>
-As I'll improve with coding, I'll make sure to better opimize the code and update this page. <br/>
-
+As I'll improve with coding, I'll make sure to optimize the code and update this page. <br/>
+<br/>
 To use the pre-made map of the picture above :
 - run the application
-- select 80 x 50 in the menu
-- click "Play"
+- select 80 x 50 in the menu and click "Play"
 - press "Shift" to access the File Menu
-- type : "test"
-- click "Load"
+- type : "test" and click "Load"
 - press "Tab" to leave the File Menu
